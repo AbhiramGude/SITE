@@ -6,7 +6,11 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
+from schemas.byelaws import ByelawsReport
+from schemas.market import MarketAnalysisReport
 from schemas.metadata import TrackedParam
+from schemas.site_infra import SiteInfraReport
+from schemas.urban import UrbanAnalysisReport
 
 GeocodeStatus = Literal["live", "fallback", "manual"]
 PlotAreaUnit = Literal["sq.m", "sq.ft", "sq.yd", "acres"]
@@ -51,10 +55,10 @@ class SiteWorkspaceState(BaseModel):
     """Top-level workspace container with typed placeholders for Steps 2–9."""
 
     base_site: BaseSiteProfile | None = None
-    urban_analysis: Any | None = None
-    market_analysis: Any | None = None
-    site_infra: Any | None = None
-    byelaws: Any | None = None
+    urban_analysis: UrbanAnalysisReport | None = None
+    market_analysis: MarketAnalysisReport | None = None
+    site_infra: SiteInfraReport | None = None
+    byelaws: ByelawsReport | None = None
     cross_analysis: Any | None = None
     hbu: Any | None = None
     risks: Any | None = None

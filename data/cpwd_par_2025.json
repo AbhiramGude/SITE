@@ -1,0 +1,39 @@
+{
+  "source": "CPWD Plinth Area Rates (PAR) 2025 — Opt-In Civil Baseline Reference",
+  "usage_note": "Strictly opt-in. NEVER auto-applied. Apply only after confirming specification, soil/foundation conditions, height band, and city cost index (CCI).",
+  "civil_baselines_inr_sqm": {
+    "rcc_up_to_6_storeys_low": {
+      "label": "RCC Framed Building up to 6 storeys (Standard Finish)",
+      "rate_inr_sqm": 23530.0
+    },
+    "rcc_up_to_6_storeys_high": {
+      "label": "RCC Framed Building up to 6 storeys (Superior Finish)",
+      "rate_inr_sqm": 31990.0
+    },
+    "basement_inr_sqm": {
+      "label": "Basement (Excavation + RCC Retaining Structure)",
+      "rate_inr_sqm": 23170.0
+    },
+    "stilt_inr_sqm": {
+      "label": "Stilt Parking Floor",
+      "rate_inr_sqm": 9870.0
+    }
+  },
+  "em_services_notes": {
+    "internal_water_sanitary_pct": "4% – 6% of civil cost (typical)",
+    "internal_electrical_pct": "10% – 12.5% of civil cost (typical)",
+    "fire_fighting_lifts_hvac_note": "Add extra for high-rise fire safety, elevators, STP, DG backup, and central HVAC depending on NBC 2016 occupancy group.",
+    "city_cost_index_note": "Adjust by applicable CPWD Cost Index for your specific city/district before final underwriting."
+  },
+  "recommended_opt_in_by_nbc_group": {
+    "nbc_a4_residential": {"label": "RCC Residential (Mid-Spec)", "rate_inr_sqm": 27760.0},
+    "nbc_a5_hotel": {"label": "RCC Hospitality Base (Excl. FF&E)", "rate_inr_sqm": 31990.0},
+    "nbc_b_educational": {"label": "RCC Institutional / School", "rate_inr_sqm": 25500.0},
+    "nbc_c1_institutional": {"label": "RCC Hospital Shell (Excl. Medical Gas/Equip)", "rate_inr_sqm": 31990.0},
+    "nbc_d_assembly": {"label": "RCC Assembly Shell", "rate_inr_sqm": 29500.0},
+    "nbc_e_business": {"label": "RCC Commercial Office Warm Shell", "rate_inr_sqm": 29000.0},
+    "nbc_f1_mercantile_retail": {"label": "RCC High-Street Retail Shell", "rate_inr_sqm": 26500.0},
+    "nbc_f3_mercantile_mall": {"label": "RCC Mall Core & Shell", "rate_inr_sqm": 31990.0},
+    "nbc_h_storage": {"label": "RCC Standard Structure (PEB may differ)", "rate_inr_sqm": 23530.0}
+  }
+}

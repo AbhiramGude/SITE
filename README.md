@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-# SITE
-
-site scope analysis
-=======
 # SiteScope v2 — Step 1: Base Website
 
 Lightweight, modular foundation for locating any site pin in India, resolving full place details via OpenStreetMap Nominatim, and recording base plot requirements with explicit metadata tagging.
@@ -64,4 +59,3 @@ streamlit run app.py
 3. Choose your repository, branch (`main`), and main file path (`app.py`).
 4. Under **Advanced settings**, select **Python 3.12**.
 5. Click **Deploy**.
->>>>>>> 78902c6 (Step 1: Base website with map and geocoding)

@@ -1,0 +1,41 @@
+{
+  "national": [
+    {"name": "RBI DBIE (Macro, Rates & Credit)", "url": "https://data.rbi.org.in/", "category": "Macro / Rates"},
+    {"name": "NHB RESIDEX (Official Housing Price Index)", "url": "https://residex.nhbonline.org.in/", "category": "Price Index"},
+    {"name": "CPWD Publications (PAR 2025 / DSR)", "url": "https://cpwd.gov.in/Documents/cpwd_publication.aspx", "category": "Cost Reference"}
+  ],
+  "states": {
+    "Andhra Pradesh": [
+      {"name": "IGRS Andhra Pradesh (Market Value / Registration)", "url": "https://registration.ap.gov.in/igrs", "category": "Circle Rate / Comps"},
+      {"name": "AP RERA (Registered Projects & Supply)", "url": "https://rera.ap.gov.in/", "category": "RERA Supply"}
+    ],
+    "Telangana": [
+      {"name": "Telangana Registration & Stamps (IGRS)", "url": "https://registration.telangana.gov.in/", "category": "Circle Rate / Comps"},
+      {"name": "TG RERA (Registered Projects & Supply)", "url": "https://rera.telangana.gov.in/", "category": "RERA Supply"}
+    ],
+    "Karnataka": [
+      {"name": "Kaveri Online Services (Guidance Value)", "url": "https://kaveri.karnataka.gov.in/", "category": "Circle Rate / Comps"},
+      {"name": "Karnataka RERA", "url": "https://rera.karnataka.gov.in/", "category": "RERA Supply"}
+    ],
+    "Maharashtra": [
+      {"name": "IGR Maharashtra (Ready Reckoner / e-Search)", "url": "https://igrmaharashtra.gov.in/", "category": "Circle Rate / Comps"},
+      {"name": "MahaRERA", "url": "https://www.maharera.maharashtra.gov.in/", "category": "RERA Supply"}
+    ],
+    "Tamil Nadu": [
+      {"name": "TNREGINET (Guideline Value)", "url": "https://tnreginet.gov.in/", "category": "Circle Rate / Comps"},
+      {"name": "TNRERA", "url": "https://rera.tn.gov.in/", "category": "RERA Supply"}
+    ],
+    "West Bengal": [
+      {"name": "WB Registration (e-Assessment / Market Value)", "url": "https://wbregistration.gov.in/", "category": "Circle Rate / Comps"},
+      {"name": "WB RERA", "url": "https://rera.wb.gov.in/", "category": "RERA Supply"}
+    ],
+    "Delhi": [
+      {"name": "DORIS Delhi (Circle Rates)", "url": "https://doris.delhigovt.nic.in/", "category": "Circle Rate / Comps"},
+      {"name": "Delhi RERA", "url": "https://rera.delhi.gov.in/", "category": "RERA Supply"}
+    ],
+    "Uttar Pradesh": [
+      {"name": "IGRSUP (Circle Rates & Property Search)", "url": "https://igrsup.gov.in/", "category": "Circle Rate / Comps"},
+      {"name": "UP RERA", "url": "https://www.up-rera.in/", "category": "RERA Supply"}
+    ]
+  }
+}

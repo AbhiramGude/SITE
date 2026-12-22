@@ -1,0 +1,52 @@
+{
+  "jurisdiction_id": "ap_vizag",
+  "name": "Visakhapatnam · AP Building Rules 2017 (+ Amendments)",
+  "regime": "AP_Setback_Height",
+  "source_citation": "AP Building Rules, G.O.Ms.No.119 (28-03-2017) — verify latest G.O.Ms. 114/273/161 & 2025/2026 MA&UD amendments in books/",
+  "epistemic_note": "Opt-in baseline extracted verbatim from uploaded AP G.O.Ms.No.119 PDF. Always tagged Uncertain until confirmed Known against latest Master Plan / amendments.",
+  "rule_57_table_17_front_setback_by_road_width_m": [
+    {"max_road_width_m": 12.0, "front_setback_m": 3.0},
+    {"max_road_width_m": 18.0, "front_setback_m": 4.0},
+    {"max_road_width_m": 24.0, "front_setback_m": 5.0},
+    {"max_road_width_m": 30.0, "front_setback_m": 6.0},
+    {"max_road_width_m": 999.0, "front_setback_m": 7.5}
+  ],
+  "rule_57_table_17_non_high_rise_side_rear_m": [
+    {"min_plot_sqm": 0, "max_plot_sqm": 100, "max_height_m": 10.0, "side_rear_m": 0.5},
+    {"min_plot_sqm": 100, "max_plot_sqm": 200, "max_height_m": 10.0, "side_rear_m": 1.0},
+    {"min_plot_sqm": 200, "max_plot_sqm": 300, "max_height_m": 10.0, "side_rear_m": 1.5},
+    {"min_plot_sqm": 300, "max_plot_sqm": 400, "max_height_m": 12.0, "side_rear_m": 2.0},
+    {"min_plot_sqm": 400, "max_plot_sqm": 500, "max_height_m": 12.0, "side_rear_m": 2.5},
+    {"min_plot_sqm": 500, "max_plot_sqm": 1500, "max_height_m": 18.0, "side_rear_m": 6.0},
+    {"min_plot_sqm": 1500, "max_plot_sqm": 2500, "max_height_m": 18.0, "side_rear_m": 6.0},
+    {"min_plot_sqm": 2500, "max_plot_sqm": 9999999, "max_height_m": 18.0, "side_rear_m": 7.0}
+  ],
+  "table_18_high_rise": [
+    {"min_height_m": 18.0, "max_height_m": 21.0, "min_road_width_m": 12.0, "all_round_setback_m": 7.0},
+    {"min_height_m": 21.0, "max_height_m": 24.0, "min_road_width_m": 12.0, "all_round_setback_m": 8.0},
+    {"min_height_m": 24.0, "max_height_m": 27.0, "min_road_width_m": 18.0, "all_round_setback_m": 9.0},
+    {"min_height_m": 27.0, "max_height_m": 30.0, "min_road_width_m": 18.0, "all_round_setback_m": 10.0},
+    {"min_height_m": 30.0, "max_height_m": 35.0, "min_road_width_m": 24.0, "all_round_setback_m": 11.0},
+    {"min_height_m": 35.0, "max_height_m": 40.0, "min_road_width_m": 24.0, "all_round_setback_m": 12.0},
+    {"min_height_m": 40.0, "max_height_m": 45.0, "min_road_width_m": 24.0, "all_round_setback_m": 13.0},
+    {"min_height_m": 45.0, "max_height_m": 50.0, "min_road_width_m": 30.0, "all_round_setback_m": 14.0},
+    {"min_height_m": 50.0, "max_height_m": 55.0, "min_road_width_m": 30.0, "all_round_setback_m": 16.0}
+  ],
+  "table_11_parking_pct_of_bua_municipal_corp": {
+    "nbc_a4_residential": 22.0,
+    "nbc_a5_hotel": 30.0,
+    "nbc_b_educational": 22.0,
+    "nbc_c1_institutional": 22.0,
+    "nbc_d_assembly": 60.0,
+    "nbc_e_business": 30.0,
+    "nbc_f1_mercantile_retail": 30.0,
+    "nbc_f3_mercantile_mall": 50.0,
+    "nbc_h_storage": 22.0
+  },
+  "default_tot_lot_pct_above_4000_sqm": 10.0,
+  "fire_high_rise_threshold_m": 18.0,
+  "default_floor_to_floor_m": 3.2,
+  "default_stilt_plinth_m": 2.5,
+  "default_efficiency_factor": 0.72,
+  "sqm_per_ecs_reference": 25.0
+}

@@ -1,0 +1,40 @@
+{
+  "jurisdiction_id": "wb_kolkata",
+  "name": "Kolkata · KMC Building Rules 2009 (+ Amendments)",
+  "regime": "KMC_FAR_GC",
+  "source_citation": "KMC Building Rules, 2009 (Rule 69 Table 3 FAR, Rule 70 Table 4 Ground Coverage) — verify latest amendments & New Town LUDCP if applicable",
+  "epistemic_note": "Opt-in baseline extracted verbatim from uploaded KMC_Building_Rule.pdf. Always tagged Uncertain until confirmed Known against latest amendments / Building Communique.",
+  "rule_69_table_3_far_by_access_width": [
+    {"max_width_m": 2.4, "residential": 0.0, "educational": 0.0, "industrial_storage": 0.0, "commercial_mixed": 0.0},
+    {"max_width_m": 3.5, "residential": 1.25, "educational": 0.0, "industrial_storage": 0.0, "commercial_mixed": 0.0},
+    {"max_width_m": 7.0, "residential": 1.75, "educational": 0.0, "industrial_storage": 0.0, "commercial_mixed": 0.0},
+    {"max_width_m": 9.0, "residential": 2.0, "educational": 2.0, "industrial_storage": 0.0, "commercial_mixed": 0.0},
+    {"max_width_m": 15.0, "residential": 2.25, "educational": 2.25, "industrial_storage": 2.0, "commercial_mixed": 2.0},
+    {"max_width_m": 20.0, "residential": 2.5, "educational": 2.5, "industrial_storage": 2.0, "commercial_mixed": 2.25},
+    {"max_width_m": 24.0, "residential": 2.75, "educational": 2.75, "industrial_storage": 2.0, "commercial_mixed": 2.5},
+    {"max_width_m": 999.0, "residential": 3.0, "educational": 3.0, "industrial_storage": 2.0, "commercial_mixed": 2.75}
+  ],
+  "rule_70_table_4_ground_coverage_pct": {
+    "nbc_a4_residential": {"up_to_200": 60.0, "500_or_more": 50.0},
+    "nbc_a5_hotel": {"up_to_200": 40.0, "500_or_more": 40.0},
+    "nbc_b_educational": {"up_to_200": 50.0, "500_or_more": 45.0},
+    "nbc_c1_institutional": {"up_to_200": 40.0, "500_or_more": 40.0},
+    "nbc_d_assembly": {"up_to_200": 40.0, "500_or_more": 40.0},
+    "nbc_e_business": {"up_to_200": 40.0, "500_or_more": 40.0},
+    "nbc_f1_mercantile_retail": {"up_to_200": 40.0, "500_or_more": 40.0},
+    "nbc_f3_mercantile_mall": {"up_to_200": 40.0, "500_or_more": 40.0},
+    "nbc_h_storage": {"up_to_200": 40.0, "500_or_more": 40.0}
+  },
+  "default_open_spaces_m": {
+    "front": 2.0,
+    "rear": 3.0,
+    "side_1": 1.2,
+    "side_2": 2.5
+  },
+  "fire_high_rise_threshold_m": 15.5,
+  "default_floor_to_floor_m": 3.15,
+  "default_stilt_plinth_m": 2.4,
+  "default_efficiency_factor": 0.70,
+  "sqm_per_ecs_reference": 25.0,
+  "parking_bua_per_ecs_sqm": 100.0
+}
